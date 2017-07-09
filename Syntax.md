@@ -58,10 +58,29 @@ k:
    _with_items:
     - a
     - b
+ - cute: '{{ item }}'
+   _with_items:
+    - You
 >>>
 k:
  - name: a
    day: Mon
  - name: b
    day: Mon
+ - cute: You
+
+# with_nested
+k:
+ - name: '{{ j }}-{{ k }}'
+   _with_nested:
+    - j: _range: 3
+    - k: _range: 2
+>>>
+k:
+ - name: 0-0
+ - name: 0-1
+ - name: 1-0
+ - name: 1-1
+ - name: 2-0
+ - name: 2-1
 ```
