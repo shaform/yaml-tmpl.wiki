@@ -83,4 +83,21 @@ k:
  - name: 1-1
  - name: 2-0
  - name: 2-1
+
+# with_nested 2
+k:
+ - name:
+  - nickname: '{{ j }}-{{ k }}'
+    _with_nested:
+     - k: _range: '{{ j }}'
+   _with_nested:
+    - j: _range: 3
+>>>
+k:
+ - name: []
+ - name:
+  - nickname: 1-0
+ - name:
+  - nickname: 2-0
+  - nickname: 2-1
 ```
