@@ -4,7 +4,7 @@
 # range
 k:
  - _range: 2
-# =
+>>>
 k:
  - 0
  - 1
@@ -12,7 +12,7 @@ k:
 # range 2
 k:
  - _range: [2, 4]
-# =
+>>>
 k:
  - 2
  - 3
@@ -20,7 +20,7 @@ k:
 # range 3
 k:
  - _range: [2, 5, 2]
-# =
+>>>
 k:
  - 2
  - 4
@@ -29,7 +29,7 @@ k:
 k:
  - _range: 4
  - _range: 2
-# =
+>>>
 k:
  - 0
  - 1
@@ -55,10 +55,10 @@ k:
 k:
  - name: '{{ item }}'
    day: Mon
-  _with_items:
-   - a
-   - b
-# =
+   _with_items:
+    - a
+    - b
+>>>
 k:
  - name: a
    day: Mon
